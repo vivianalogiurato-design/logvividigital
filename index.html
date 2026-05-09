@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cumple de 15 - log.vividigital</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-primary": "#d2bbff",
+                      "outline-variant": "#ccc3d8",
+                      "on-primary": "#ffffff",
+                      "surface-container-high": "#e2e9ec",
+                      "surface-container-highest": "#dde4e6",
+                      "secondary-fixed-dim": "#ffb3b0",
+                      "on-tertiary-fixed-variant": "#00504c",
+                      "on-secondary-container": "#6d0010",
+                      "inverse-on-surface": "#ebf2f4",
+                      "on-error-container": "#93000a",
+                      "secondary-fixed": "#ffdad8",
+                      "on-surface-variant": "#4a4455",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary": "#ae2f34",
+                      "on-background": "#161d1f",
+                      "surface-dim": "#d4dbdd",
+                      "surface-container": "#e8eff1",
+                      "on-tertiary-fixed": "#00201e",
+                      "primary-container": "#7c3aed",
+                      "on-error": "#ffffff",
+                      "tertiary-fixed-dim": "#5dd9d0",
+                      "primary-fixed-dim": "#d2bbff",
+                      "primary-fixed": "#eaddff",
+                      "tertiary-fixed": "#7cf6ec",
+                      "surface-bright": "#f4fafd",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-fixed": "#410006",
+                      "on-primary-container": "#ede0ff",
+                      "surface": "#f4fafd",
+                      "surface-variant": "#dde4e6",
+                      "on-primary-fixed": "#25005a",
+                      "error": "#ba1a1a",
+                      "on-tertiary-container": "#7ff9ef",
+                      "inverse-surface": "#2b3234",
+                      "on-primary-fixed-variant": "#5a00c6",
+                      "outline": "#7b7487",
+                      "on-secondary": "#ffffff",
+                      "secondary-container": "#ff6b6b",
+                      "background": "#f4fafd",
+                      "surface-container-low": "#eef5f7",
+                      "tertiary": "#005854",
+                      "primary": "#630ed4",
+                      "on-secondary-fixed-variant": "#8c1520",
+                      "tertiary-container": "#00736d",
+                      "error-container": "#ffdad6",
+                      "surface-tint": "#732ee4",
+                      "on-surface": "#161d1f"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "lg": "48px",
+                      "gutter": "24px",
+                      "md": "24px",
+                      "sm": "12px",
+                      "margin-mobile": "16px",
+                      "xs": "4px",
+                      "base": "8px",
+                      "margin-desktop": "64px",
+                      "xl": "80px"
+              },
+              "fontFamily": {
+                      "label-sm": ["Plus Jakarta Sans"],
+                      "h3": ["Noto Serif"],
+                      "h2": ["Noto Serif"],
+                      "body-md": ["Plus Jakarta Sans"],
+                      "h1": ["Noto Serif"],
+                      "body-lg": ["Plus Jakarta Sans"],
+                      "cta": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                      "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Shell -->
+<header class="bg-white/70 backdrop-blur-lg dark:bg-slate-950/70 border-b border-slate-200/60 dark:border-slate-800/60 docked full-width top-0 sticky z-50 shadow-sm">
+<div class="max-w-[1200px] mx-auto px-6 h-16 flex items-center justify-between">
+<div class="flex items-center gap-8">
+<span class="text-2xl font-bold tracking-tight text-violet-600 dark:text-violet-400">log.vividigital</span>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-slate-500 dark:text-slate-400 hover:text-violet-500 transition-colors font-serif text-sm" href="#">Dashboard</a>
+<a class="text-violet-600 dark:text-violet-400 border-b-2 border-violet-600 pb-1 font-semibold font-serif text-sm" href="#">Templates</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-violet-500 transition-colors font-serif text-sm" href="#">Analytics</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-violet-500 transition-colors font-serif text-sm" href="#">Settings</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-slate-50/50 dark:hover:bg-slate-900/50 transition-all scale-95 active:scale-90">
+<span class="material-symbols-outlined text-slate-600">notifications</span>
+</button>
+<button class="p-2 rounded-full hover:bg-slate-50/50 dark:hover:bg-slate-900/50 transition-all scale-95 active:scale-90">
+<span class="material-symbols-outlined text-slate-600">account_circle</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-[1200px] mx-auto px-6 py-base lg:py-md">
+<!-- Promo Banner -->
+<div class="mb-md bg-primary-container text-on-primary-container rounded-xl p-4 flex flex-col md:flex-row items-center justify-between gap-4 shadow-lg border border-primary/20">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl">payments</span>
+<div>
+<p class="font-cta text-sm">¡10% de descuento abonando por transferencia!</p>
+<p class="text-xs opacity-90 font-label-sm">Alias: todoimpresiones.vivi</p>
+</div>
+</div>
+<div class="bg-white/20 backdrop-blur-md px-4 py-2 rounded-lg font-bold text-sm">
+                Ahorra hoy
+            </div>
+</div>
+<!-- Hero Section -->
+<section class="mb-xl text-center py-lg">
+<h1 class="font-h1 text-h1 text-primary mb-sm">Cumple de 15</h1>
+<p class="font-body-lg text-body-lg text-outline max-w-2xl mx-auto">
+                Elegancia, brillo y sofisticación para tu noche soñada. Descubre nuestra colección exclusiva de invitaciones digitales.
+            </p>
+<div class="mt-md inline-flex items-center gap-2 bg-tertiary/10 text-tertiary px-6 py-3 rounded-full border border-tertiary/20">
+<span class="material-symbols-outlined text-base">auto_fix_high</span>
+<span class="font-cta text-sm">Sube tu nuevo diseño desde el panel de control</span>
+</div>
+</section>
+<!-- Category Grid / Chips -->
+<div class="flex flex-wrap gap-sm mb-lg justify-center">
+<span class="px-6 py-2 rounded-full bg-primary text-on-primary font-label-sm cursor-pointer shadow-md">Todo 15 años</span>
+<span class="px-6 py-2 rounded-full bg-surface-container text-on-surface-variant font-label-sm hover:bg-surface-container-high transition-colors cursor-pointer">Glamour</span>
+<span class="px-6 py-2 rounded-full bg-surface-container text-on-surface-variant font-label-sm hover:bg-surface-container-high transition-colors cursor-pointer">Clásico Serif</span>
+<span class="px-6 py-2 rounded-full bg-surface-container text-on-surface-variant font-label-sm hover:bg-surface-container-high transition-colors cursor-pointer">Floral Gold</span>
+<span class="px-6 py-2 rounded-full bg-surface-container text-on-surface-variant font-label-sm hover:bg-surface-container-high transition-colors cursor-pointer">Minimalist</span>
+</div>
+<!-- Canva Integration Alert -->
+<div class="mb-lg bg-surface-container-low border border-primary/10 rounded-xl p-md flex items-start gap-4">
+<div class="bg-primary/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary">brush</span>
+</div>
+<div>
+<h4 class="font-h3 text-base text-primary mb-1">Edición instantánea en Canva</h4>
+<p class="font-body-md text-sm text-outline-variant">Todos nuestros diseños son plantillas de Canva. Una vez que realices la compra, recibirás un enlace para personalizar textos, fotos y colores de forma fácil y rápida.</p>
+</div>
+</div>
+<!-- Catalog Grid -->
+<!-- Netlify Launch Guide Section -->
+<section class="mb-xl bg-surface-container-low rounded-2xl p-md lg:p-lg border border-primary/10 shadow-sm">
+<div class="flex items-center gap-3 mb-md lg:mb-lg">
+<span class="material-symbols-outlined text-primary text-3xl">rocket_launch</span>
+<h2 class="font-h2 text-h3 lg:text-h2 text-primary">Guía de Lanzamiento</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Step 1 -->
+<div class="flex flex-col gap-sm p-4 bg-white/50 rounded-xl">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">public</span>
+<span class="font-label-sm text-primary uppercase tracking-wider text-xs">Paso 1</span>
+</div>
+<h3 class="font-h3 text-base">Tu subdominio gratuito</h3>
+<p class="font-body-md text-sm text-outline-variant">
+        ¡Es fácil y gratis! Puedes usar el subdominio gratuito <b>.netlify.app</b> para publicar tu catálogo de inmediato sin costos adicionales.
+      </p>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col gap-sm p-4 bg-white/50 rounded-xl">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">edit_note</span>
+<span class="font-label-sm text-primary uppercase tracking-wider text-xs">Paso 2</span>
+</div>
+<h3 class="font-h3 text-base">Personaliza el nombre</h3>
+<p class="font-body-md text-sm text-outline-variant">
+        En el panel de Netlify, ve a 'Site settings' y elige <b>'Edit site name'</b>. Cambia el nombre a <b>log-vividigital</b> para que tu link sea profesional.
+      </p>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col gap-sm p-4 bg-white/50 rounded-xl">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">verified</span>
+<span class="font-label-sm text-primary uppercase tracking-wider text-xs">Información</span>
+</div>
+<h3 class="font-h3 text-base">Sin complicaciones</h3>
+<p class="font-body-md text-sm text-outline-variant">
+        Por ahora <b>no necesitas 'Añadir un dominio personalizado'</b> ni configurar registros TXT. ¡Con tu nombre de Netlify ya estás listo para vender!
+      </p>
+</div>
+</div>
+<div class="mt-md p-3 bg-primary/5 rounded-lg border border-primary/10 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">celebration</span>
+<p class="text-xs font-body-md text-primary font-medium italic">
+      ¡Tu catálogo digital está a solo unos clics de estar en línea!
+    </p>
+</div>
+</section><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-gutter mb-xl">
+<!-- Main Featured Card: Mis 15 - Estilo Glamour -->
+<div class="group relative bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200">
+<div class="aspect-[2/3] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sophisticated and glamorous 15th birthday invitation card design featuring delicate gold foil typography on a deep violet and lavender background. The composition includes soft glitter particles and elegant floral illustrations in muted tones. The lighting is ethereal and warm, suggesting a high-end luxury event atmosphere. This digital template showcases a modern glassmorphic aesthetic with a polished, professional finish." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBadhffI2dPHngofxXpeozS5eS6nhCUIy7IBhA8-lK39e_nDyt1UM6O4_AyWBtmRUoROJmBQfvqF6OwPHui6yW55YGvvgFpuW6QIl9B0fDBffdMczjn0KOe9xxCllhvP5q-WapkJiMjGgGUhcAHCUCDZaryn7SHQ7eMrCEnkkSvbSVev_DoDzTTnC_TzV6TDpyK46IWAL5Jl1JgWHdVSNZY1xLmeUAUoIFPEnM-II6qSx-DaRJTAewg9ELl1nD7WHCW6B39TQSn"/>
+<div class="absolute top-4 right-4 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-sm text-xs shadow-md">
+                        Glamour
+                    </div>
+<div class="absolute bottom-4 right-4 w-16 h-16 bg-secondary text-white rounded-full flex flex-col items-center justify-center font-bold shadow-lg transform rotate-12 group-hover:rotate-0 transition-transform">
+<span class="text-xs">ARS</span>
+<span class="text-sm">$5.500</span>
+</div>
+</div>
+<div class="p-md">
+<h3 class="font-h3 text-lg mb-xs text-on-background">Mis 15 - Estilo Glamour</h3>
+<p class="font-body-md text-sm text-outline-variant mb-md">Tipografía dorada y fondo violeta profundo.</p>
+<div class="flex items-center justify-between mb-md">
+<span class="font-label-sm text-primary text-lg">$12 USD</span>
+</div>
+<div class="flex flex-col gap-2">
+<button class="w-full bg-primary text-on-primary font-cta py-3 rounded-lg hover:bg-primary-container transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">shopping_cart</span>
+                            Comprar ahora
+                        </button>
+<button class="w-full border border-primary text-primary font-cta py-3 rounded-lg hover:bg-primary/5 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">edit</span>
+                            Editar Plantilla
+                        </button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200">
+<div class="aspect-[2/3] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An elegant invitation for a 15th birthday party featuring light pink and rose gold accents. The design uses high-quality serif typography and delicate botanical line art on a crisp white background. The mood is romantic, airy, and celebratory, perfectly capturing the festive essence of a Quinceañera. Soft shadows and a clean grid layout enhance the modern-professional feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzsrLJ4RcyAkxQka_yv6P1RRW1dSmcf_vZ6fr1_APecl9r3xBY6teGjfZmExpLi6J4e1Bp7y_XZuigkdQAJWbx83_iOopmG1vvV7rLhynfKvd4Yihv6r67wndl3UsNU61jHXEeNyA2gzlUnArXji9mtriTV8i8riQZb1hr2ZeVBItIV9mEfU4fkA7Tj-pQExfttQAeMiFHg9Afg5xD7-agqqcKoP3ukNtJU_UZqqjRNC0_bLmZPeBa2e-Vdilifk9itMTh-qFn"/>
+<div class="absolute top-4 right-4 bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full font-label-sm text-xs shadow-md">
+                        Quinceañera
+                    </div>
+</div>
+<div class="p-md">
+<h3 class="font-h3 text-lg mb-xs text-on-background">Rose Gold Dreams</h3>
+<p class="font-body-md text-sm text-outline-variant mb-md">Sutiles detalles en oro rosa y flores blancas.</p>
+<div class="flex flex-col gap-2">
+<button class="w-full bg-primary text-on-primary font-cta py-3 rounded-lg hover:bg-primary-container transition-all">Comprar ahora</button>
+<button class="w-full border border-primary text-primary font-cta py-3 rounded-lg hover:bg-primary/5 transition-all">Editar Plantilla</button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200">
+<div class="aspect-[2/3] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A dark and moody 15th birthday invitation with starry night themes and midnight blue gradients. The typography is rendered in bright silver foil that pops against the dark background. The lighting in the image is cinematic, with small glowing points resembling stars. This luxury design targets high-end milestone celebrations with a sophisticated, cosmic aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaL_Ztep5bz5wxPTlyfvIXfCKIeRCH_9anS7GmJGEym9ZjUjCOhOpHolLIxRGjvA073Nmkzafcxoshjm6MX7I0CUhFpJW2C1XpgGeB4NMXP-SviPayYoxe6ktBw25UDzzIaohBz6zPFvJzipLtTaJm3N_gqloesrhoV7IWMYF6knplBSK4VC3YpU7dnATMEaoPXsjwRHmyZsw_VYF6aiSYx6XChnHBEv34hBLuswquJd_3Qid3OwAv-FTMbLwB-WAgY7beM-YE"/>
+<div class="absolute top-4 right-4 bg-inverse-primary text-on-primary-fixed px-3 py-1 rounded-full font-label-sm text-xs shadow-md">
+                        Midnight
+                    </div>
+</div>
+<div class="p-md">
+<h3 class="font-h3 text-lg mb-xs text-on-background">Noche de Estrellas</h3>
+<p class="font-body-md text-sm text-outline-variant mb-md">Fondo azul noche con estrellas plateadas.</p>
+<div class="flex flex-col gap-2">
+<button class="w-full bg-primary text-on-primary font-cta py-3 rounded-lg hover:bg-primary-container transition-all">Comprar ahora</button>
+<button class="w-full border border-primary text-primary font-cta py-3 rounded-lg hover:bg-primary/5 transition-all">Editar Plantilla</button>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group relative bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200">
+<div class="aspect-[2/3] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A festive and vibrant party invitation template for a 15th birthday, showcasing a modern glassmorphic UI style with blurred overlays and bright accent colors. The design includes placeholders for high-resolution event photos and energetic, bold lettering. The lighting is warm and joyful, reflecting a milestone birthday celebration in a modern, professional digital format." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJ_wcJECq8vg9wTo-RldntRLab7cl5NuhgqG-ux9mPQ9vSYZuRSgQn8N7Masud1bJBTX8qPg3lEXYzAJYd-tnTGVfisstg8CB9iWXTLD5AMsfyMLMRdB29H1ZCMtX27tnaMwrOAcPbIvyG1s_FvF0JvOd1MVUsOfRmIq1FEXGz6gTvGAJQPpwlmeUWHzZ9XTv6dDbAaudfbjsiveVIRWYCmvN2NSoAgoXzu6myTVIMY1rQfhLM3C8rdviS6cZuRtkRrsOaMI4L"/>
+<div class="absolute top-4 right-4 bg-surface-container-highest text-on-surface-variant px-3 py-1 rounded-full font-label-sm text-xs shadow-md">
+                        Modern
+                    </div>
+</div>
+<div class="p-md">
+<h3 class="font-h3 text-lg mb-xs text-on-background">Vibra Juvenil</h3>
+<p class="font-body-md text-sm text-outline-variant mb-md">Estilo moderno con bloques de color pastel.</p>
+<div class="flex flex-col gap-2">
+<button class="w-full bg-primary text-on-primary font-cta py-3 rounded-lg hover:bg-primary-container transition-all">Comprar ahora</button>
+<button class="w-full border border-primary text-primary font-cta py-3 rounded-lg hover:bg-primary/5 transition-all">Editar Plantilla</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Progress Flow for customization -->
+<section class="mt-xl py-lg border-t border-slate-200/60">
+<h2 class="font-h2 text-h2 text-center mb-lg">¿Cómo funciona?</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md items-center text-center">
+<div class="flex flex-col items-center">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center font-serif text-xl mb-md">1</div>
+<h4 class="font-h3 text-lg mb-2">Elige tu diseño</h4>
+<p class="text-sm text-outline-variant px-4">Explora nuestro catálogo y selecciona la tarjeta que mejor combine con tu fiesta.</p>
+</div>
+<div class="hidden md:block h-px bg-slate-200 flex-1"></div>
+<div class="flex flex-col items-center">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center font-serif text-xl mb-md">2</div>
+<h4 class="font-h3 text-lg mb-2">Personaliza en Canva</h4>
+<p class="text-sm text-outline-variant px-4">Recibe el link de acceso y cambia textos, fotos y colores a tu gusto.</p>
+</div>
+<div class="hidden md:block h-px bg-slate-200 flex-1"></div>
+<div class="flex flex-col items-center">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center font-serif text-xl mb-md">3</div>
+<h4 class="font-h3 text-lg mb-2">Envía por WhatsApp</h4>
+<p class="text-sm text-outline-variant px-4">Descarga como PDF o imagen y comparte la alegría con todos tus invitados.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-slate-950 full-width border-t border-slate-200 dark:border-slate-800 pt-8 mt-12">
+<div class="max-w-[1200px] mx-auto py-8 px-6 flex flex-col md:flex-row justify-between items-center">
+<p class="font-serif text-xs text-slate-500">© 2024 log.vividigital Admin Portal</p>
+<div class="flex gap-6 mt-4 md:mt-0">
+<a class="font-serif text-xs text-slate-400 hover:text-slate-600 transition-opacity duration-150 hover:underline decoration-violet-500" href="#">Privacy Policy</a>
+<a class="font-serif text-xs text-slate-400 hover:text-slate-600 transition-opacity duration-150 hover:underline decoration-violet-500" href="#">Terms of Service</a>
+<a class="font-serif text-xs text-slate-400 hover:text-slate-600 transition-opacity duration-150 hover:underline decoration-violet-500" href="#">Support</a>
+</div>
+</div>
+</footer>
+<!-- Bottom Nav Mobile -->
+<div class="md:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 flex justify-around p-2 z-50 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)]">
+<button class="flex flex-col items-center p-2 text-slate-500">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px]">Home</span>
+</button>
+<button class="flex flex-col items-center p-2 text-violet-600 font-bold">
+<span class="material-symbols-outlined">folder_open</span>
+<span class="text-[10px]">Templates</span>
+</button>
+<button class="flex flex-col items-center p-2 text-slate-500">
+<span class="material-symbols-outlined">payments</span>
+<span class="text-[10px]">Sales</span>
+</button>
+<button class="flex flex-col items-center p-2 text-slate-500">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-[10px]">Ajustes</span>
+</button>
+</div>
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-20 md:bottom-8 right-8 z-[60] bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center shadow-xl hover:scale-110 active:scale-95 transition-all" href="https://wa.me/#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.246 2.248 3.484 5.232 3.484 8.412-.003 6.557-5.338 11.892-11.893 11.892-1.997-.001-3.951-.5-5.688-1.448l-6.309 1.656zm6.224-3.82s.297.176.711.423c1.479.881 3.177 1.346 4.908 1.347 5.346 0 9.695-4.347 9.697-9.694 0-2.591-1.008-5.027-2.84-6.859-1.832-1.832-4.268-2.84-6.858-2.84-5.347 0-9.696 4.348-9.698 9.696 0 2.02.631 3.992 1.825 5.641l.24.333-1.1 4.016 4.107-1.077z"></path></svg>
+</a>
+</body></html>
